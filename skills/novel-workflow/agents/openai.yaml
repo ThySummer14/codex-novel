@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex 小说工作台"
+  short_description: "多小说创作、Codex 任务协议、精确检查与复盘迭代"
+  default_prompt: "使用 $novel-workflow 打开小说工作区，检查当前作品并生成下一项可执行的 Codex 任务。"

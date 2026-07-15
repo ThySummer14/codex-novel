@@ -1,0 +1,23 @@
+{
+  "name": "codex-novel",
+  "version": "0.5.0",
+  "description": "A Codex-native desktop and browser workspace for planning, drafting, validating, reviewing, and exporting Chinese fiction.",
+  "author": {
+    "name": "Codex Novel Project"
+  },
+  "keywords": ["novel", "writing", "chinese", "codex", "fiction"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex 小说工作台",
+    "shortDescription": "多小说创作、Codex 任务协议、精确检查与复盘迭代",
+    "longDescription": "把 Codex 变成可实际使用的小说创作软件：既可双击 macOS 应用，也可使用浏览器工作台；支持新建、导入和切换多本小说，直接编辑设定、大纲与追踪资料，按项目启用写作指南，以 V4 结构化协议生成可执行的 Codex 任务，并把工程问题定位到具体文件和行号。作品完成后可生成复盘与指南更新建议，只有人工确认后才会形成指南新版本。",
+    "developerName": "Codex Novel Project",
+    "category": "Productivity",
+    "capabilities": ["Desktop App", "Interactive Workspace", "Codex Task Protocol", "Write", "Import", "Export", "Guide Library", "Review", "Detailed Validation"],
+    "defaultPrompt": [
+      "打开小说工作区，检查当前作品并生成下一项 Codex 任务",
+      "根据我的创意创建一部长篇小说并完善创作资料",
+      "复盘当前小说，列出证据并生成写作指南更新建议"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+.DS_Store
+**/.DS_Store
+__pycache__/
+*.pyc
+.build/
+.playwright-cli/
+.novel-workspace/
+Codex 小说工作台.app/
+graphify-out/
+output/
+*.log
